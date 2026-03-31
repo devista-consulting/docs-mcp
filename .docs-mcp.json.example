@@ -1,0 +1,6 @@
+{
+  "docs": "./docs",
+  "include": ["**/*.md", "**/*.mdx"],
+  "exclude": ["**/node_modules/**"],
+  "name": "my-project-docs"
+}
