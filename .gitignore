@@ -1,0 +1,4 @@
+node_modules/
+.docs-mcp/
+npm-debug.log*
+.DS_Store
