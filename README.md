@@ -142,6 +142,7 @@ Then your `.mcp.json` simplifies to:
 |-----|-------------|
 | `--docs <path>` | Path to documentation folder (required unless set in config file) |
 | `--name <name>` | Server name shown in MCP clients (default: `docs-mcp`) |
+| `--reindex` | Force a full rebuild of the search index on startup |
 
 ### Config File (`.docs-mcp.json`)
 

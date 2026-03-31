@@ -27,6 +27,11 @@ describe("parseCliArgs", () => {
     const result = parseCliArgs(["node", "docs-mcp"]);
     expect(result).toEqual({});
   });
+
+  it("parses --reindex flag", () => {
+    const result = parseCliArgs(["node", "docs-mcp", "--docs", "./docs", "--reindex"]);
+    expect(result.reindex).toBe(true);
+  });
 });
 
 describe("loadConfigFile", () => {

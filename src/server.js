@@ -8,7 +8,7 @@ import { getPage } from "./tools/get-page.js";
 import { listSections } from "./tools/list-sections.js";
 
 async function ensureIndex(config) {
-  const stale = await isIndexStale(config);
+  const stale = config.reindex || await isIndexStale(config);
 
   if (stale) {
     console.error("Index is stale or missing, rebuilding...");

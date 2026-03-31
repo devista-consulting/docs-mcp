@@ -14,6 +14,8 @@ export function parseCliArgs(argv) {
       args.docs = argv[++i];
     } else if (argv[i] === "--name" && argv[i + 1]) {
       args.name = argv[++i];
+    } else if (argv[i] === "--reindex") {
+      args.reindex = true;
     }
   }
   return args;
@@ -43,5 +45,6 @@ export function resolveConfig(cliArgs, fileConfig, cwd) {
     exclude: cliArgs.exclude || fileConfig.exclude || DEFAULTS.exclude,
     name: cliArgs.name || fileConfig.name || DEFAULTS.name,
     dataDir: path.join(cwd, ".docs-mcp"),
+    reindex: cliArgs.reindex || false,
   };
 }
